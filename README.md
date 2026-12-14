@@ -1,19 +1,11 @@
-# htwsaar-i-mst-vorlage [![Build LaTeX document](https://github.com/systemtechniklabor/htwsaar-i-mst-vorlage/actions/workflows/build_pdf.yml/badge.svg)](https://github.com/systemtechniklabor/htwsaar-i-mst-vorlage/actions/workflows/build_pdf.yml)
+# Evaluierung lokaler KI-Modelle auf Android für BCI-Anwendungen
 
-Eine LaTeX-Vorlage für Abschlussarbeiten im Bereich Informatik/Mechatronik-Sensortechnik an der htw saar. Auch für die DFHI-Informatik-Studiengänge geeignet (Deckblatt).
+Bachelorarbeit von Ahmed Chaabo, B.Sc. Praktische Informatik, htw saar (2026), entstanden in der Systems Neuroscience & Neurotechnology Unit.
 
-Details zur Installation und Konfiguration sind in der Vorlage selbst enthalten.
+**Fragestellung:** Können kleine Sprachmodelle direkt auf einem Android-Smartphone, ohne Internetverbindung, aufbereitete EEG-Messwerte verständlich erklären?
 
-[Das Wiki](https://github.com/systemtechniklabor/htwsaar-i-mst-vorlage/wiki) enthält Best Practices und weitere Hinweise (ist aktuell noch im Aufbau).
+**Umsetzung:** Erweiterung einer bestehenden Android-App um Merkmalsextraktion aus EEG-Rohdaten, Anbindung von drei lokalen Sprachmodellen (Gemma 3 1B, Gemma 2 2B, Qwen 2.5 1.5B) über LiteRT-LM und einen automatischen Benchmark für Antwortzeit, Ressourcenverbrauch und Stabilität.
 
-### Hinweis zum Ausdruck des Abgabeexemplars
-Bitte drucken Sie das Dokument *beidseitig* (doppelseitig) aus, weil dies Papier spart und professioneller aussieht.
+📄 **Die Arbeit als PDF:** [Bachelorarbeit_Ahmed_Chaabo.pdf](Bachelorarbeit_Ahmed_Chaabo.pdf)
 
-### Hinweis zu Thesen in englischer Sprache
-Falls Sie die Thesis auf Englisch schreiben, *müssen* Sie jedoch die folgenden Teile aus juristischen Gründen in deutscher Sprache (wie in der Vorlage) belassen:
-* Titelseite
-* Selbständigkeitserklärung
-* Sperrvermerk (falls verwendet)
-
-### Hinweis zu Absätzen und Zeilenumbrüchen
-Gedankengänge bitte durch Absätze trennen, das ist im LaTeX-Quelltext eine `Leerzeile`. Leerzeilen nicht in Kombination mit `\\` bzw. `\newline` verwenden. Idealerweise `\\` bzw. `\newline` gar nicht verwenden. :innocent:
+Geschrieben mit der LaTeX-Vorlage [htwsaar-i-mst-vorlage](https://github.com/systemtechniklabor/htwsaar-i-mst-vorlage).
